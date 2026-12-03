@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.streamlit/secrets.toml
+.vscode/
+data/raw/
+data/processed/
+docs/dataset_sample.csv
+docs/jobs_without_intern_in_title.csv
+evaluation/relevance_judgments_template.csv
+evaluation/relevance_judgments.csv
+evaluation/*.tmp
+
+evaluation/pooled_labels.csv
+evaluation/ranked_results.csv

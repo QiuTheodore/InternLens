@@ -1,0 +1,51 @@
+﻿query_id,query,method,response_time_ms
+Q01,Python software engineering internships,BM25,8.984
+Q01,Python software engineering internships,Sentence-BERT,11.853
+Q02,Backend developer internship using Java and SQL,BM25,16.871
+Q02,Backend developer internship using Java and SQL,Sentence-BERT,11.691
+Q03,Full stack internships with React and JavaScript,BM25,19.63
+Q03,Full stack internships with React and JavaScript,Sentence-BERT,13.044
+Q04,Machine learning internships for graduate students,BM25,18.202
+Q04,Machine learning internships for graduate students,Sentence-BERT,11.838
+Q05,Data science internship requiring Python and statistics,BM25,21.763
+Q05,Data science internship requiring Python and statistics,Sentence-BERT,13.257
+Q06,Cybersecurity internship for computer science students,BM25,22.621
+Q06,Cybersecurity internship for computer science students,Sentence-BERT,12.506
+Q07,Cloud engineering internship with AWS or Azure,BM25,20.654
+Q07,Cloud engineering internship with AWS or Azure,Sentence-BERT,10.771
+Q08,Frontend development internship using HTML CSS and React,BM25,21.2
+Q08,Frontend development internship using HTML CSS and React,Sentence-BERT,12.964
+Q09,Mobile application development internship,BM25,12.861
+Q09,Mobile application development internship,Sentence-BERT,11.268
+Q10,Database engineering internship with PostgreSQL,BM25,17.788
+Q10,Database engineering internship with PostgreSQL,Sentence-BERT,10.987
+Q11,Software engineering internship in California,BM25,21.695
+Q11,Software engineering internship in California,Sentence-BERT,20.814
+Q12,Internships in New York City,BM25,19.079
+Q12,Internships in New York City,Sentence-BERT,16.04
+Q13,Remote data analyst internship,BM25,14.344
+Q13,Remote data analyst internship,Sentence-BERT,12.176
+Q14,Engineering internship in Illinois,BM25,13.157
+Q14,Engineering internship in Illinois,Sentence-BERT,13.565
+Q15,Finance internship in Chicago,BM25,14.822
+Q15,Finance internship in Chicago,Sentence-BERT,13.644
+Q16,Internship for a master's degree student,BM25,21.621
+Q16,Internship for a master's degree student,Sentence-BERT,12.405
+Q17,Internship for undergraduate computer science students,BM25,20.208
+Q17,Internship for undergraduate computer science students,Sentence-BERT,11.853
+Q18,PhD research internship in artificial intelligence,BM25,19.327
+Q18,PhD research internship in artificial intelligence,Sentence-BERT,13.169
+Q19,Summer 2026 software engineering internship,BM25,17.051
+Q19,Summer 2026 software engineering internship,Sentence-BERT,12.787
+Q20,Internship with no prior professional experience required,BM25,26.805
+Q20,Internship with no prior professional experience required,Sentence-BERT,11.871
+Q21,I want to build APIs and server-side applications,BM25,24.851
+Q21,I want to build APIs and server-side applications,Sentence-BERT,13.231
+Q22,I want to analyze data and create dashboards for business teams,BM25,33.279
+Q22,I want to analyze data and create dashboards for business teams,Sentence-BERT,12.785
+Q23,An internship involving automation and cloud infrastructure,BM25,20.447
+Q23,An internship involving automation and cloud infrastructure,Sentence-BERT,10.791
+Q24,A product design internship focused on user experience,BM25,22.053
+Q24,A product design internship focused on user experience,Sentence-BERT,12.496
+Q25,"An internship combining programming, experimentation, and research",BM25,22.141
+Q25,"An internship combining programming, experimentation, and research",Sentence-BERT,12.285

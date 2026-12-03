@@ -1,0 +1,3 @@
+method,queries_evaluated,precision_at_10,mrr_at_10,timing_queries,average_response_time_ms
+BM25,9,0.8111111111111111,0.8555555555555556,25,19.65816
+Sentence-BERT,9,0.788888888888889,0.8333333333333334,25,12.803640000000003

@@ -1,0 +1,26 @@
+query_id,query,labeled,total,complete
+Q01,Python software engineering internships,20,20,True
+Q02,Backend developer internship using Java and SQL,16,16,True
+Q03,Full stack internships with React and JavaScript,17,17,True
+Q04,Machine learning internships for graduate students,19,19,True
+Q05,Data science internship requiring Python and statistics,14,14,True
+Q06,Cybersecurity internship for computer science students,19,19,True
+Q07,Cloud engineering internship with AWS or Azure,17,17,True
+Q08,Frontend development internship using HTML CSS and React,16,16,True
+Q09,Mobile application development internship,17,17,True
+Q10,Database engineering internship with PostgreSQL,14,19,False
+Q11,Software engineering internship in California,0,19,False
+Q12,Internships in New York City,0,19,False
+Q13,Remote data analyst internship,0,20,False
+Q14,Engineering internship in Illinois,0,17,False
+Q15,Finance internship in Chicago,0,20,False
+Q16,Internship for a master's degree student,0,20,False
+Q17,Internship for undergraduate computer science students,0,19,False
+Q18,PhD research internship in artificial intelligence,0,18,False
+Q19,Summer 2026 software engineering internship,0,17,False
+Q20,Internship with no prior professional experience required,0,20,False
+Q21,I want to build APIs and server-side applications,0,20,False
+Q22,I want to analyze data and create dashboards for business teams,0,18,False
+Q23,An internship involving automation and cloud infrastructure,0,19,False
+Q24,A product design internship focused on user experience,0,16,False
+Q25,"An internship combining programming, experimentation, and research",0,20,False

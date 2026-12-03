@@ -1,0 +1,102 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "Python software engineering internships"
+  },
+  {
+    "query_id": "Q02",
+    "query": "Backend developer internship using Java and SQL"
+  },
+  {
+    "query_id": "Q03",
+    "query": "Full stack internships with React and JavaScript"
+  },
+  {
+    "query_id": "Q04",
+    "query": "Machine learning internships for graduate students"
+  },
+  {
+    "query_id": "Q05",
+    "query": "Data science internship requiring Python and statistics"
+  },
+  {
+    "query_id": "Q06",
+    "query": "Cybersecurity internship for computer science students"
+  },
+  {
+    "query_id": "Q07",
+    "query": "Cloud engineering internship with AWS or Azure"
+  },
+  {
+    "query_id": "Q08",
+    "query": "Frontend development internship using HTML CSS and React"
+  },
+  {
+    "query_id": "Q09",
+    "query": "Mobile application development internship"
+  },
+  {
+    "query_id": "Q10",
+    "query": "Database engineering internship with PostgreSQL"
+  },
+  {
+    "query_id": "Q11",
+    "query": "Software engineering internship in California"
+  },
+  {
+    "query_id": "Q12",
+    "query": "Internships in New York City"
+  },
+  {
+    "query_id": "Q13",
+    "query": "Remote data analyst internship"
+  },
+  {
+    "query_id": "Q14",
+    "query": "Engineering internship in Illinois"
+  },
+  {
+    "query_id": "Q15",
+    "query": "Finance internship in Chicago"
+  },
+  {
+    "query_id": "Q16",
+    "query": "Internship for a master's degree student"
+  },
+  {
+    "query_id": "Q17",
+    "query": "Internship for undergraduate computer science students"
+  },
+  {
+    "query_id": "Q18",
+    "query": "PhD research internship in artificial intelligence"
+  },
+  {
+    "query_id": "Q19",
+    "query": "Summer 2026 software engineering internship"
+  },
+  {
+    "query_id": "Q20",
+    "query": "Internship with no prior professional experience required"
+  },
+  {
+    "query_id": "Q21",
+    "query": "I want to build APIs and server-side applications"
+  },
+  {
+    "query_id": "Q22",
+    "query": "I want to analyze data and create dashboards for business teams"
+  },
+  {
+    "query_id": "Q23",
+    "query": "An internship involving automation and cloud infrastructure"
+  },
+  {
+    "query_id": "Q24",
+    "query": "A product design internship focused on user experience"
+  },
+  {
+    "query_id": "Q25",
+    "query": "An internship combining programming, experimentation, and research"
+  }
+]
