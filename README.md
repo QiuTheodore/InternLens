@@ -131,3 +131,10 @@ InternLens/
 ## Data source
 
 The raw dataset is obtained from the `arham766/internships-2026` GitHub repository. Review the source repository's terms and usage conditions before redistributing the raw data.
+
+## Project Presentation and Software Tutorial
+
+- [Presentation Slides (PowerPoint)](docs/InternLens_CS410_Presentation.pptx)
+- [Software Usage Tutorial (Illinois Media Space)](https://mediaspace.illinois.edu/media/t/1_we74fn4o)
+
+The presentation covers project motivation, objectives, technical approaches, experimental results, and a live demonstration of InternLens.
